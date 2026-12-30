@@ -27,7 +27,7 @@ header nav{margin-left:auto}
 .card p:lang(zh),.rows p:lang(zh),.map h3:lang(zh){text-wrap:balance}.card p:lang(zh),.rows p:lang(zh),.map h3:lang(zh),.map li:lang(zh){word-break:keep-all;overflow-wrap:anywhere}
 .hero{background:var(--panel);border-radius:32px;margin:0 var(--gap);padding:clamp(36px,7vh,68px) 28px clamp(44px,9vh,84px);text-align:center}
 .hero .logo{height:clamp(88px,12.6vw,132px);margin:0 auto clamp(26px,4.5vh,42px)}
-.slogan{font-size:clamp(20px,2.2vw,24px);line-height:1.35;margin-top:14px;text-wrap:balance}
+.slogan{font-size:clamp(20px,2.2vw,24px);line-height:1.35;margin-top:14px;text-wrap:balance}.slogan span{display:block;margin-top:10px}
 .posts{display:flex;flex-wrap:wrap;justify-content:center;gap:24px 72px;margin-top:40px}
 .posts p{color:var(--soft)}.posts b{color:var(--ink);font-weight:400;font-size:18px}
 
