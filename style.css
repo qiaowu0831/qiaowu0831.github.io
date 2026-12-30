@@ -3,6 +3,8 @@
   --bg:light-dark(#fff,#0f131a);--panel:light-dark(#f4f5f7,#171c25);--ink:light-dark(#15181e,#eef0f4);--soft:light-dark(#626874,#a4abb9);
   --line:light-dark(#e4e6eb,#303846);--card:light-dark(#fff,#202733);--link:light-dark(#c3c8d1,#465062);--accent:light-dark(#2b4d7d,#84cfd1);--dot:#84cfd1; /* dot in Ronda's logo */
   --font:Aptos,"Aptos Light","Segoe UI","Helvetica Neue",Roboto,system-ui,sans-serif;--gap:32px}
+/* Chinese page: Latin letters stay in the font above, Chinese characters use a light, plain typeface of the YaHei / Xihei kind */
+:root:lang(zh),.lang:lang(zh){--font:Aptos,"Aptos Light","Segoe UI","Helvetica Neue","PingFang SC","Microsoft YaHei",STXihei,"Heiti SC","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.55 var(--font)}
@@ -17,7 +19,12 @@ h3{font-weight:400;font-size:18px;line-height:1.4}
 header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 28px;flex-wrap:wrap;padding:14px var(--gap) 18px}
 .logo{display:block;height:40px;width:auto;overflow:visible;color:light-dark(#15181e,#fff)}
 nav{display:flex;flex-wrap:wrap;gap:4px 26px}nav a{color:var(--soft);text-decoration:none}nav a:hover{color:var(--ink)}
+header nav{margin-left:auto}
+.lang{font-family:var(--font);background:var(--panel);border-radius:20px;padding:1px 14px;font-size:15px;line-height:24px;text-decoration:none}
+@media(max-width:700px){header nav{order:1;width:100%}}
 
+:lang(zh) :is(h1,h2):not(:lang(en)){letter-spacing:0}body:lang(zh){line-height:1.7}:lang(zh)>body .lead{line-height:1.75}:lang(zh) header{line-height:1.55}
+.card p:lang(zh),.rows p:lang(zh),.map h3:lang(zh){text-wrap:balance}.card p:lang(zh),.rows p:lang(zh),.map h3:lang(zh),.map li:lang(zh){word-break:keep-all;overflow-wrap:anywhere}
 .hero{background:var(--panel);border-radius:32px;margin:0 var(--gap);padding:clamp(36px,7vh,68px) 28px clamp(44px,9vh,84px);text-align:center}
 .hero .logo{height:clamp(88px,12.6vw,132px);margin:0 auto clamp(26px,4.5vh,42px)}
 .slogan{font-size:clamp(20px,2.2vw,24px);line-height:1.35;margin-top:14px;text-wrap:balance}
